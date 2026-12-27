@@ -44,7 +44,7 @@
 
 # 
 
-# !\[Inventory Showcase](screenshots/inventory-showcase.png)
+# <img src="./screenshots/inventory-showcase.png" alt="Inventory showcase" width="475">
 
 # 
 
@@ -78,9 +78,9 @@
 
 # 
 
-# !\[Boss Presets](screenshots/boss-presets.png)
+# <img src="./screenshots/boss-presets.png" alt="Boss presets">
 
-
+# 
 
 # \## Shift + Right-click
 
@@ -94,7 +94,7 @@
 
 # 
 
-# !\[Right Click Menu](screenshots/right-click-menu.png)
+# <img src="./screenshots/right-click-menu.png" alt="Right-click color menu">
 
 # 
 
@@ -104,7 +104,11 @@
 
 # Adjust the overlay style, opacity, border width,
 
-# box size and alignment through the pluginer
+# box size and alignment through the plugin settings.
+
+# 
+
+# Colors are assigned to inventory positions rather
 
 # than individual items.
 
@@ -124,5 +128,5 @@
 
 # 
 
-# Created by sassafrasoil.
+# Created by SassafrasOil.
 
