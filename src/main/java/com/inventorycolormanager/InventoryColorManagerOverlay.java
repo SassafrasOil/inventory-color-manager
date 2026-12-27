@@ -8,7 +8,7 @@ import java.awt.Rectangle;
 import javax.inject.Inject;
 import net.runelite.api.Client;
 import net.runelite.api.widgets.Widget;
-import net.runelite.api.widgets.WidgetInfo;
+import net.runelite.api.gameval.InterfaceID;
 import net.runelite.client.ui.overlay.Overlay;
 import net.runelite.client.ui.overlay.OverlayLayer;
 import net.runelite.client.ui.overlay.OverlayPosition;
@@ -39,7 +39,7 @@ public class InventoryColorManagerOverlay extends Overlay
     @Override
     public Dimension render(Graphics2D graphics)
     {
-        Widget inventory = client.getWidget(WidgetInfo.INVENTORY);
+        Widget inventory = client.getWidget(InterfaceID.INVENTORY, 0);
         if (inventory == null || inventory.isHidden())
         {
             return null;
