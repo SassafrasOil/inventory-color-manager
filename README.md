@@ -44,7 +44,7 @@
 
 # 
 
-# !\[Inventory showcase](screenshots/inventory-showcase.png)
+# !\[Inventory Showcase](screenshots/inventory-showcase.png)
 
 # 
 
@@ -78,7 +78,7 @@
 
 # 
 
-# !\[Boss presets](screenshots/boss-presets.png)
+# !\[Boss Presets](screenshots/boss-presets.png)
 
 
 
@@ -94,7 +94,7 @@
 
 # 
 
-# !\[Right-click menu](screenshots/right-click-menu.png)
+# !\[Right-click Color Menu](screenshots/right-click-menu.png)
 
 # 
 
