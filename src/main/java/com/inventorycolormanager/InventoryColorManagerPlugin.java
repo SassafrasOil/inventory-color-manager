@@ -16,7 +16,7 @@ import net.runelite.api.MenuEntry;
 import net.runelite.api.Point;
 import net.runelite.api.events.MenuOpened;
 import net.runelite.api.widgets.Widget;
-import net.runelite.api.widgets.WidgetInfo;
+import net.runelite.api.gameval.InterfaceID;
 import net.runelite.client.config.ConfigManager;
 import net.runelite.client.eventbus.Subscribe;
 import net.runelite.client.events.ConfigChanged;
@@ -205,7 +205,7 @@ public class InventoryColorManagerPlugin extends Plugin
 
     private int getHoveredSlot()
     {
-        Widget inventory = client.getWidget(WidgetInfo.INVENTORY);
+        Widget inventory = client.getWidget(InterfaceID.INVENTORY, 0);
 
         if (inventory == null || inventory.isHidden())
         {
