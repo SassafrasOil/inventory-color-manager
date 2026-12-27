@@ -94,7 +94,7 @@
 
 # 
 
-# !\[Right-click Color Menu](screenshots/right-click-menu.png)
+# !\[Right Click Menu](screenshots/right-click-menu.png)
 
 # 
 
